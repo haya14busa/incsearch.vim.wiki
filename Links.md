@@ -1,0 +1,2 @@
+- reddit: [haya14busa/incsearch: improved incremental search : vim](http://www.reddit.com/r/vim/comments/2jozdv/haya14busaincsearch_improved_incremental_search/)
+- usevim: [Improved Incremental Searching](http://usevim.com/2014/10/20/incsearch/)
